@@ -1,4 +1,5 @@
 import React from "react";
+import profileImage from "../assets/profile_mine_remove.png";
 
 const About = () => {
   return (
@@ -10,7 +11,7 @@ const About = () => {
         <div class="about-content">
           <div class="about-img">
             <img
-              src="https://media.licdn.com/dms/image/v2/D5603AQEj08oQQez-og/profile-displayphoto-crop_800_800/B56ZgMtYQlHsAI-/0/1752559879719?e=1758153600&v=beta&t=4svoFbC5kUJQgtelo_jND7wEsp_7ByZ8-Yz7Syk5J_I"
+              src={profileImage}
               alt="khabindra tamang"
             />
           </div>
