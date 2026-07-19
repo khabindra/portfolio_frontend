@@ -1,55 +1,24 @@
 import React from "react";
+import resumePDF from "../assets/resume_mine.pdf";
 
 const Footer = () => {
   return (
-    <footer>
-      <div class="container">
-        <div class="footer-content">
-          <div class="footer-about">
-            <h3>Khabindra Tamang</h3>
-            <p>
-              A dedicated full-stack developer specializing in scalable backend
-              systems and modern web apps using the MERN stack. Let’s turn
-              powerful ideas into impactful digital solutions!
-            </p>
-
-            <div class="social-links">
-              <a href="https://github.com/khabindra">
-                <i class="fab fa-github"></i>
-              </a>
-              <a href="https://www.linkedin.com/in/khabindra-tamang-4094812a0/">
-                <i class="fab fa-linkedin-in"></i>
-              </a>
-            </div>
-          </div>
-
-          <div class="footer-links">
-            <h3>Quick Links</h3>
-            <ul>
-              <li>
-                <a href="#home">Home</a>
-              </li>
-              <li>
-                <a href="#about">About</a>
-              </li>
-              <li>
-                <a href="#skills">Skills</a>
-              </li>
-              <li>
-                <a href="#projects">Projects</a>
-              </li>
-              <li>
-                <a href="#resume">Resume</a>
-              </li>
-              <li>
-                <a href="#contact">Contact</a>
-              </li>
-            </ul>
-          </div>
+    <footer className="site-footer" id="contact">
+      <div className="container">
+        <h2 className="footer-cta">
+          Let's build scalable systems together.
+        </h2>
+        
+        <div className="footer-links">
+          <a href="mailto:pujakhabi78@gmail.com">pujakhabi78@gmail.com</a>
+          <a href="https://github.com/khabindra" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/khabindra-tamang-4094812a0/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href={resumePDF} download>Download Resume (PDF) ↘</a>
         </div>
 
-        <div class="copyright">
-          <p>&copy; 2023 Khabindra Tamang. All Rights Reserved.</p>
+        <div className="copyright">
+          <span className="mono">© {new Date().getFullYear()} Khabindra Tamang</span>
+          <span className="mono">Built with React & Vite</span>
         </div>
       </div>
     </footer>
